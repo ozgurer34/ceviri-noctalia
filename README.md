@@ -2,8 +2,8 @@
 
 Noctalia üst barından açılan, İngilizce ↔ Türkçe çeviri paneli. Kaynak dil otomatik algılanır; uzun metinler parçalara ayrılarak sırayla çevrilir.
 
+![Desktop Dancer demosu](ceviri_eklenti.webp)
 
-ceviri_eklenti.webp
 
 Bu depo **eklenti** sürümüdür. Bağımsız masaüstü uygulaması: [ozgurer34/ceviri](https://github.com/ozgurer34/ceviri)
 
