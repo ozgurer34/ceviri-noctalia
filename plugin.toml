@@ -1,0 +1,21 @@
+
+id = "ozgur/ceviri"
+name = "Çeviri"
+version = "1.0.0"
+plugin_api = 42
+author = "Ozgur"
+description = "Bağımsız çeviri paneli"
+
+[[panel]]
+id = "main"
+entry = "main.luau"
+width = 460
+height = "content"
+max_height = 700
+placement = "attached"
+open_near_click = true
+dismiss_on_outside_click = false
+
+[[widget]]
+id = "button"
+entry = "widget.luau"
